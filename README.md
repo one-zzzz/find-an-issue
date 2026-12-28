@@ -33,17 +33,10 @@ It only reads from GitHub. Without signing in, GitHub allows 60 requests an hour
 
 ## Install
 
-**Claude Code, as a plugin:**
+**Claude Code:** run this, then start a new session.
 
 ```
-/plugin marketplace add one-zzzz/claude-skills
-/plugin install find-an-issue@one-zzzz-skills
-```
-
-**Claude Code, by hand:**
-
-```
-git clone https://github.com/one-zzzz/find-an-issue ~/.claude/skills/find-an-issue
+git clone https://github.com/one-zzzz/find-an-issue "$HOME/.claude/skills/find-an-issue"
 ```
 
 **Claude app:** download this repository as a zip and upload it where you manage your skills.
